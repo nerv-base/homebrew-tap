@@ -4,7 +4,7 @@
 class Kiseki < Formula
   desc "Universal anime-aesthetic terminal theming engine (Rust single binary)"
   homepage "https://kisekiterm.dev"
-  version "2.0.0-beta.2"
+  version "2.0.0-beta.5"
   license "MIT"
 
   depends_on "oh-my-posh"
@@ -14,33 +14,33 @@ class Kiseki < Formula
 
   on_macos do
     on_arm do
-      url "https://kisekiterm.dev/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-aarch64-apple-darwin.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-aarch64-apple-darwin.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-aarch64-apple-darwin.tar.gz"
-      sha256 "93537744cc88fbef6bf3536b12020af29ab989112af48cc987ac841bd10966d4"
+      url "https://kisekiterm.dev/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-aarch64-apple-darwin.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-aarch64-apple-darwin.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-aarch64-apple-darwin.tar.gz"
+      sha256 "1eda258095f8e40c19e941d59266fc901d88102ba3690caf08bdff987b59b0aa"
     end
 
     on_intel do
-      url "https://kisekiterm.dev/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-x86_64-apple-darwin.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-x86_64-apple-darwin.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-x86_64-apple-darwin.tar.gz"
-      sha256 "22d6bc8adc9e3a5a86ae72c6042907004dd00047c2fba6d23906da32ba798d4a"
+      url "https://kisekiterm.dev/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-x86_64-apple-darwin.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-x86_64-apple-darwin.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-x86_64-apple-darwin.tar.gz"
+      sha256 "3df0d076a50c00ace599ef65bfa4802d5f39a1e88f37ecb113a67eadd7f5aa76"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://kisekiterm.dev/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-aarch64-unknown-linux-musl.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-aarch64-unknown-linux-musl.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "97413272c605ded33456e3c0da29db049e0349aa2a2c2fb896b7a5c1a4d3bbcb"
+      url "https://kisekiterm.dev/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-aarch64-unknown-linux-musl.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-aarch64-unknown-linux-musl.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2b100a191fde861f3f85e87c76bbd4dec92a422304f633398b8a06a27ba9e6f8"
     end
 
     on_intel do
-      url "https://kisekiterm.dev/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-x86_64-unknown-linux-musl.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-x86_64-unknown-linux-musl.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.2/kiseki-v2.0.0-beta.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "12e7580204e7b1849e7ce624f976997188930a2f79a83cb106d7951ae4bff45e"
+      url "https://kisekiterm.dev/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-x86_64-unknown-linux-musl.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-x86_64-unknown-linux-musl.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0-beta.5/kiseki-v2.0.0-beta.5-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "617d88573767fb12ac04b3aa971301d257f9fc89848e6705462d078b29294b00"
     end
   end
 
@@ -52,6 +52,8 @@ class Kiseki < Formula
 
   def caveats
     <<~EOS
+      Install the four core font families for your user:
+        kiseki deps install --only-fonts
       Run the interactive setup wizard to attach Kiseki to your terminal and shell:
         kiseki init
     EOS
