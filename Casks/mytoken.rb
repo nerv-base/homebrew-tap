@@ -1,6 +1,6 @@
 cask "mytoken" do
-  version "0.6.1"
-  sha256 "5680e8d4c23223fd6b1468c8134fe4b6009d53c222bc0a1ddd7a75977b74eeed"
+  version "0.6.2"
+  sha256 "a19b4db9b0f2008eb3c61c7aa818e991553bfbab6755de09021335b0312c087e"
 
   url "https://github.com/nerv-base/mytoken/releases/download/v#{version}/mytoken-#{version}-darwin-universal.dmg"
   name "MyToken!!!!!"
