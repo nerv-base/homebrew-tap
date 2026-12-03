@@ -4,43 +4,47 @@
 class Kiseki < Formula
   desc "Universal anime-aesthetic terminal theming engine (Rust single binary)"
   homepage "https://kisekiterm.dev"
-  version "2.0.0"
+  version "2.1.0-beta.1"
   license "MIT"
 
   depends_on "oh-my-posh"
   depends_on "fastfetch"
+  depends_on "eza"
+  depends_on "bat"
+  depends_on "fzf"
+  depends_on "zoxide"
   depends_on "zsh-syntax-highlighting"
   depends_on "zsh-autosuggestions"
 
   on_macos do
     on_arm do
-      url "https://kisekiterm.dev/releases/v2.0.0/kiseki-v2.0.0-aarch64-apple-darwin.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0/kiseki-v2.0.0-aarch64-apple-darwin.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0/kiseki-v2.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "86f385e829284b9c12054a3ad62ad7b61800b790c7dc5c409b969ad990a5564a"
+      url "https://kisekiterm.dev/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-aarch64-apple-darwin.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-aarch64-apple-darwin.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-aarch64-apple-darwin.tar.gz"
+      sha256 "aae9dadf41444785d92b39b656d3375e553bec6443ca4970f9a6cc58bf6055d5"
     end
 
     on_intel do
-      url "https://kisekiterm.dev/releases/v2.0.0/kiseki-v2.0.0-x86_64-apple-darwin.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0/kiseki-v2.0.0-x86_64-apple-darwin.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0/kiseki-v2.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7a5121740c91fd173de747e6a0f7f82e3630815042b5f43317a6013bceb0e9da"
+      url "https://kisekiterm.dev/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-x86_64-apple-darwin.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-x86_64-apple-darwin.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-x86_64-apple-darwin.tar.gz"
+      sha256 "59ef8fb0435bba9d6cc8201d0a323e21398b2272381ac322914f9b84e8fabf1d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://kisekiterm.dev/releases/v2.0.0/kiseki-v2.0.0-aarch64-unknown-linux-musl.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0/kiseki-v2.0.0-aarch64-unknown-linux-musl.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0/kiseki-v2.0.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c24d47c7b72e367c49ca1bc7ee977a98516fc98fb11e35cae5795bfcfb403fd2"
+      url "https://kisekiterm.dev/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-aarch64-unknown-linux-musl.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-aarch64-unknown-linux-musl.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ba48f32fe3b7451393ff635dbc804ddab5aed6d15e3c07d967acedd1434739dc"
     end
 
     on_intel do
-      url "https://kisekiterm.dev/releases/v2.0.0/kiseki-v2.0.0-x86_64-unknown-linux-musl.tar.gz"
-      mirror "https://kiseki-dl.nerv-base.com/releases/v2.0.0/kiseki-v2.0.0-x86_64-unknown-linux-musl.tar.gz"
-      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.0.0/kiseki-v2.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8220c0f1f2592cee28667c77343e55cc0db2762ac62d28b715e50c4811dec9d4"
+      url "https://kisekiterm.dev/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-x86_64-unknown-linux-musl.tar.gz"
+      mirror "https://kiseki-dl.nerv-base.com/releases/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-x86_64-unknown-linux-musl.tar.gz"
+      mirror "https://github.com/nerv-base/kiseki-terminal/releases/download/v2.1.0-beta.1/kiseki-v2.1.0-beta.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cf0b0a4a30689c036fdeeeca863edc205c724e8e488bdd95b506a79937d523e0"
     end
   end
 
